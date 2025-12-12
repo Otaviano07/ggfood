@@ -1,0 +1,5 @@
+CREATE TABLE restaurante (
+    id BIGSERIAL NOT NULL PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    taxa_frete DECIMAL(10, 2) NOT NULL
+);
