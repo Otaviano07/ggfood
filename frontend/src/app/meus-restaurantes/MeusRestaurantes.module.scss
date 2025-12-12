@@ -1,0 +1,121 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.novoBtn {
+  background-color: #0070f3;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #005bb5;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.restauranteCard {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info {
+  h2 {
+    margin-bottom: 0.5rem;
+  }
+  p {
+    color: #666;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.actionBtn {
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #e0e0e0;
+  }
+}
+
+.desativarBtn {
+  background-color: transparent;
+  color: #d32f2f;
+  border-color: #d32f2f;
+
+  &:hover {
+    background-color: #d32f2f;
+    color: white;
+  }
+}
+
+.inativosSection {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid #eaeaea;
+}
+
+.toggleInativosBtn {
+  background: none;
+  border: 1px solid #666;
+  color: #666;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+}
+
+.inativoCard {
+  opacity: 0.7;
+  background-color: #f9f9f9;
+}
+
+.reativarBtn {
+  background-color: transparent;
+  color: #2e7d32;
+  border-color: #2e7d32;
+
+  &:hover {
+    background-color: #2e7d32;
+    color: white;
+  }
+}
+
+.error {
+  color: #d32f2f;
+  text-align: center;
+}
