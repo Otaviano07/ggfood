@@ -1,0 +1,45 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:13
+    container_name: ggfood-postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: ggfood
+      POSTGRES_USER: ggfood
+      POSTGRES_PASSWORD: ggfood
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ggfood-backend
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/ggfood
+    depends_on:
+      - postgres
+    restart: always
+
+#  npm install -> npm run dev (na pasta do frontend - rodar a parte para não ficar reiniciando o backend / db)
+#  frontend:
+#    build:
+#      context: ./frontend
+#      dockerfile: Dockerfile
+#    container_name: ggfood-frontend
+#    ports:
+#      - "3000:3000"
+#    volumes:
+#      - ./frontend:/app
+#      - /app/node_modules
+#    depends_on:
+#      - backend
+#    restart: always
+
+volumes:
+  pgdata:
